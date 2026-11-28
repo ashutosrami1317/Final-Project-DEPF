@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "source": "dummy-economic-api",
+  "data": [
+    {
+      "region": "North",
+      "unemployment_rate": 5.8,
+      "inflation_rate": 5.1
+    },
+    {
+      "region": "South",
+      "unemployment_rate": 4.6,
+      "inflation_rate": 4.7
+    },
+    {
+      "region": "East",
+      "unemployment_rate": 7.2,
+      "inflation_rate": 5.6
+    },
+    {
+      "region": "West",
+      "unemployment_rate": 5.1,
+      "inflation_rate": 4.9
+    }
+  ]
+}
